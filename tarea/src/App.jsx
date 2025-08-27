@@ -10,6 +10,9 @@ import EjercicioOcho from './componentes/EjercicioOcho'
 import EjercicioNueve from './componentes/EjercicioNueve'
 import EjercicioDiez from './componentes/EjercicioDiez'
 import EjercicioOnce from './componentes/EjercicioOnce'
+import EjercicioDoce from './componentes/EjercicioDoce'
+import EjercicioTrece from './componentes/EjercicioTrece'
+import EjercicioCatorce from './componentes/EjercicioCatorce'
 
 function App() {
   return (
@@ -25,6 +28,9 @@ function App() {
     <EjercicioNueve/>
     <EjercicioDiez/>
     <EjercicioOnce/>
+    <EjercicioDoce/>
+    <EjercicioTrece/>
+    <EjercicioCatorce/>
     </>
   )
 }
